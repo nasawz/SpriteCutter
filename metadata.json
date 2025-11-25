@@ -1,0 +1,5 @@
+{
+  "name": "SpriteCutter",
+  "description": "A powerful tool to crop sprite sheets and sticker grids into individual images. Supports configurable grid dimensions and one-click ZIP download.",
+  "requestFramePermissions": []
+}
